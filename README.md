@@ -1,6 +1,6 @@
 # PSX-OBJ for Blender 5.0
 
-Version 0.1.0 is an experimental import, animation and viewport toolkit. The original standalone exporter and example project are preserved below.
+Version 0.1.0 is an experimental import, animation and viewport toolkit. The [original standalone exporter](#legacy-standalone-add-on) is still available.
 
 ## Installation
 
@@ -130,7 +130,6 @@ The commands above use synthetic records and Blender’s factory cube. See [emul
 ## Legacy standalone add-on
 
 # PlayStation RSD exporter for Blender 3.2.1+!
-![Example Project](https://user-images.githubusercontent.com/11562971/179373557-aca8542b-cd5b-4830-81e7-608cf237dae6.png)
 ![Blender_and_a_PlayStation_emulator_side_by_side](https://user-images.githubusercontent.com/11562971/179373665-e7b504aa-291d-453b-8cf8-d5ff008eb734.PNG)
 
 
