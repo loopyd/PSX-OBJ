@@ -1,0 +1,138 @@
+[
+  {
+    "binary": "e9bc163f2eb51791e1f9617ba8392fa0edce91e2aeccb39e1635c4161d8e7e86",
+    "captures": {
+      "commands.bin": "0d405bf9501035dc12b4194e543ddadfd445f3cb73b9e8ebf56e9a5082174104",
+      "final-screen.bin": "b3b8ee22b01f148451c1ae7ef5b80aca2c8dca08344f45ba321860b71094c4db",
+      "final-vram.bin": "8098502c2f5198cc64717a9597833ff2618a7288f1758473a1abf78f8dd3cea0",
+      "initial-vram.bin": "a64614703e7769e41b0e0313ee63f01379b397810442b98904349179867ceff2"
+    },
+    "display": {
+      "x": 0,
+      "y": 0
+    },
+    "display_equal": true,
+    "elapsed_seconds": 6.70607526099775,
+    "emulator_revision": "4379077702fd32a4f33d3a559879ac1acb4e0224",
+    "hardware": "unverified",
+    "inputs": {
+      "disc:cue": "999ea6b59dcd7834e41de6d57b511e60d389bfc8125c0bd34ac4311dcfc4f11f",
+      "file:STATE": "f3722a426b9d4d36c32a961cb44a51245d11f96a26bcd9280ad1b8903e250155",
+      "origin": "5caa945905e4d5cf9aec374f609576e347c6f814802b817f2dc86b33b8ff5b73"
+    },
+    "origin": "local BOF3 state after prior host RAM edits",
+    "packets": 611,
+    "profile": "NTSC 320x240 progressive",
+    "scope": "Captured GP0 commands and initial VRAM only. Prior state edits may be present.",
+    "session": "area-one",
+    "status": "pass",
+    "trace": [
+      "drawing and transfer commands 479",
+      "identical VRAM"
+    ],
+    "vram_equal": true,
+    "vsyncs": 1
+  },
+  {
+    "binary": "e9bc163f2eb51791e1f9617ba8392fa0edce91e2aeccb39e1635c4161d8e7e86",
+    "captures": {
+      "commands.bin": "0d405bf9501035dc12b4194e543ddadfd445f3cb73b9e8ebf56e9a5082174104",
+      "final-screen.bin": "b3b8ee22b01f148451c1ae7ef5b80aca2c8dca08344f45ba321860b71094c4db",
+      "final-vram.bin": "8098502c2f5198cc64717a9597833ff2618a7288f1758473a1abf78f8dd3cea0",
+      "initial-vram.bin": "a64614703e7769e41b0e0313ee63f01379b397810442b98904349179867ceff2"
+    },
+    "display": {
+      "x": 0,
+      "y": 0
+    },
+    "display_equal": true,
+    "elapsed_seconds": 6.94203121602186,
+    "emulator_revision": "4379077702fd32a4f33d3a559879ac1acb4e0224",
+    "hardware": "unverified",
+    "inputs": {
+      "disc:cue": "999ea6b59dcd7834e41de6d57b511e60d389bfc8125c0bd34ac4311dcfc4f11f",
+      "file:STATE": "f3722a426b9d4d36c32a961cb44a51245d11f96a26bcd9280ad1b8903e250155",
+      "origin": "5caa945905e4d5cf9aec374f609576e347c6f814802b817f2dc86b33b8ff5b73"
+    },
+    "origin": "local BOF3 state after prior host RAM edits",
+    "packets": 611,
+    "profile": "NTSC 320x240 progressive",
+    "scope": "Captured GP0 commands and initial VRAM only. Prior state edits may be present.",
+    "session": "area-two",
+    "status": "pass",
+    "trace": [
+      "drawing and transfer commands 479",
+      "identical VRAM"
+    ],
+    "vram_equal": true,
+    "vsyncs": 2
+  },
+  {
+    "binary": "e9bc163f2eb51791e1f9617ba8392fa0edce91e2aeccb39e1635c4161d8e7e86",
+    "captures": {
+      "commands.bin": "1615e1144af01120767667a3bd8245d45af4fdac7a6c6008f61a8449d9bd54b0",
+      "final-screen.bin": "91979b4b9ead88784e32ba4b1b1d26d998272fad649ad8570f3d02cfd4ad16bc",
+      "final-vram.bin": "665d30776c5eec1d61627ee3fd88253f2c89f0dc4299b8f8fde9be2355ac33f1",
+      "initial-vram.bin": "a64614703e7769e41b0e0313ee63f01379b397810442b98904349179867ceff2"
+    },
+    "display": {
+      "x": 0,
+      "y": 240
+    },
+    "display_equal": true,
+    "elapsed_seconds": 6.939434348983923,
+    "emulator_revision": "4379077702fd32a4f33d3a559879ac1acb4e0224",
+    "hardware": "unverified",
+    "inputs": {
+      "disc:cue": "999ea6b59dcd7834e41de6d57b511e60d389bfc8125c0bd34ac4311dcfc4f11f",
+      "file:STATE": "f3722a426b9d4d36c32a961cb44a51245d11f96a26bcd9280ad1b8903e250155",
+      "origin": "5caa945905e4d5cf9aec374f609576e347c6f814802b817f2dc86b33b8ff5b73"
+    },
+    "origin": "local BOF3 state after prior host RAM edits",
+    "packets": 1220,
+    "profile": "NTSC 320x240 progressive",
+    "scope": "Captured GP0 commands and initial VRAM only. Prior state edits may be present.",
+    "session": "area-three",
+    "status": "pass",
+    "trace": [
+      "drawing and transfer commands 956",
+      "identical VRAM"
+    ],
+    "vram_equal": true,
+    "vsyncs": 3
+  },
+  {
+    "binary": "e9bc163f2eb51791e1f9617ba8392fa0edce91e2aeccb39e1635c4161d8e7e86",
+    "captures": {
+      "commands.bin": "1a2daebe010aa25e70e0fb77a663e11f7a4dac838a8aa966823b3f11583aa7d5",
+      "final-screen.bin": "692d1a89c9ebb1e472721c5ceef96d36a8c753e3c175cdcdb227f535e944bf64",
+      "final-vram.bin": "b3cee16776d86a313fcaf2097e3bdc89f86423eb3b351029d8ab717dcc08af4f",
+      "initial-vram.bin": "b3cee16776d86a313fcaf2097e3bdc89f86423eb3b351029d8ab717dcc08af4f"
+    },
+    "display": {
+      "x": 0,
+      "y": 0
+    },
+    "display_equal": true,
+    "elapsed_seconds": 6.890354581002612,
+    "emulator_revision": "4379077702fd32a4f33d3a559879ac1acb4e0224",
+    "hardware": "unverified",
+    "inputs": {
+      "disc:cue": "999ea6b59dcd7834e41de6d57b511e60d389bfc8125c0bd34ac4311dcfc4f11f",
+      "file:STATE": "5efaf18a0e83ff6bd01db4c41c2336f0b6ebe1c5a168978935ac2c087db212f8",
+      "origin": "6c19a4231506bb372e2dab7ceff723604809dd15475fd880e334a9d359c78d6d"
+    },
+    "origin": "local BOF3 state after prior host RAM edits",
+    "packets": 284,
+    "profile": "NTSC 320x240 progressive",
+    "scope": "Captured GP0 commands and initial VRAM only. Prior state edits may be present.",
+    "session": "area67-one",
+    "status": "pass",
+    "trace": [
+      "drawing and transfer commands 142",
+      "identical VRAM"
+    ],
+    "vram_equal": true,
+    "vsyncs": 1
+  }
+]

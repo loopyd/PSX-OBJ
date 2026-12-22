@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "psx_obj"
+version = "0.1.0"
+name = "PSX-OBJ"
+tagline = "Import PlayStation models and preview animated geometry"
+maintainer = "PSX-OBJ contributors"
+type = "add-on"
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+[permissions]
+files = "Read models and animations and write verified local exports"
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc"]

@@ -1,0 +1,20 @@
+[package]
+name = "psx-bridge"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+psx-sony = { path = "../sony" }
+psx-evaluator = { path = "../evaluator" }
+psx-rasterizer = { path = "../rasterizer" }
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+undocumented_unsafe_blocks = "deny"
